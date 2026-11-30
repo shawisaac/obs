@@ -60,9 +60,9 @@ export const metadata: Metadata = {
     title:     `${SITE_NAME} — Boutique en ligne Côte d'Ivoire`,
     description: "Boutique en ligne à Abidjan : décoration, meubles, valises et plus. Livraison partout en Côte d'Ivoire.",
     images: [{
-      url:    '/og-image.jpg',
-      width:  1200,
-      height: 630,
+      url:    '/og-image.png',
+      width:  1711,
+      height: 900,
       alt:    `${SITE_NAME} — Boutique en ligne`,
     }],
   },
