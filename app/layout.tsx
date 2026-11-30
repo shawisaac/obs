@@ -6,11 +6,29 @@ import './globals.css'
 import { CartProvider } from '@/context/CartContext'
 import { Toaster } from 'react-hot-toast'
 
-const SITE_URL  = process.env.NEXT_PUBLIC_SITE_URL || 'https://oshoppingbyshaw.ci'
+const SITE_URL  = process.env.NEXT_PUBLIC_SITE_URL || 'https://oshopping-by-shaw.com'
 const SITE_NAME = "O'Shopping by Shaw"
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+    // Favicon et icônes
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      {
+        url: '/icon.png',
+        type: 'image/png',
+        sizes: '512x512',
+      },
+    ],
+    apple: [
+      {
+        url: '/apple-icon.png',
+        sizes: '180x180',
+        type: 'image/png',
+      },
+    ],
+  },
 
   title: {
     default:  `${SITE_NAME} — Boutique en ligne Côte d'Ivoire`,
