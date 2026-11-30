@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     card:        'summary_large_image',
     title:       `${SITE_NAME} — Boutique en ligne`,
     description: "Boutique en ligne Abidjan — Livraison partout en Côte d'Ivoire.",
-    images:      ['/og-image.jpg'],
+    images:      ['/og-image.png'],
   },
 
   // Robots
