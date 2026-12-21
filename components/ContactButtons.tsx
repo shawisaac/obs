@@ -20,7 +20,7 @@ export default function ContactButtons({ waNumber, mapsUrl }: Props) {
     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 16 }}>
       {/* WhatsApp */}
       <a
-        href={`https://wa.me/${waNumber}?text=Bonjour%20O'Shopping%20by%20Shaw%20!`}
+        href={`https://wa.me/${waNumber}?text=${encodeURIComponent("Bonjour O'Shopping by Shaw ! Je visite votre boutique en ligne et je souhaiterais avoir plus d'informations sur vos produits.")}`}
         target="_blank" rel="noopener noreferrer"
         onMouseEnter={() => setHovWa(true)}
         onMouseLeave={() => setHovWa(false)}
