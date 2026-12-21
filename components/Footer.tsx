@@ -85,12 +85,9 @@ export default function Footer() {
           <div>
             <p style={{ fontSize: 10, letterSpacing: 2.5, textTransform: 'uppercase', color: '#aaa', fontWeight: 600, marginBottom: 20 }}>Contact</p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-
-               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: 10, fontSize: 13.5, color: '#666', textDecoration: 'none'}}>
-                  <MessageCircle size={14} color="#25D366" /> WhatsApp disponible
-               </a>
               
               {[
+                [MessageCircle, 'WhatsApp disponible'] as const,
                 [Mail,          'oshoppingbyshaw@gmail.com'] as const,
                 [MapPin,        "Camp commando, Koumassi, Abidjan, Côte d'Ivoire"    ] as const,
                 [Phone,         'Service client 7j/7'       ] as const,
