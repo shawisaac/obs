@@ -5,31 +5,33 @@
 'use client'
 
 import { useState } from 'react'
-import { Send, Check } from 'lucide-react'
+import { Send, MessageCircle } from 'lucide-react'
 
 export default function ContactForm() {
-  const [form, setForm]     = useState({ nom: '', email: '', message: '' })
-  const [sent, setSent]     = useState(false)
-  const [loading, setLoading] = useState(false)
+  const [form, setForm] = useState({
+    nom: '',
+    email: '',
+    message: ''
+  })
 
-  const handleSubmit = async () => {
+  const waNumber = '2250759791222'
+
+  const handleSubmit = () => {
     if (!form.nom.trim() || !form.message.trim()) return
-    setLoading(true)
-    await new Promise(r => setTimeout(r, 800))
-    setSent(true)
-    setLoading(false)
-  }
 
-  if (sent) {
-    return (
-      <div className="flex flex-col items-center justify-center text-center py-16 bg-rose-50 rounded-2xl border border-rose-100 h-full">
-        <div className="w-16 h-16 rounded-full bg-rose-100 flex items-center justify-center mb-4">
-          <Check size={28} className="text-rose-600" />
-        </div>
-        <h3 className="font-serif text-xl text-rose-600 mb-2">Message envoyé !</h3>
-        <p className="text-sm text-gray-500">Nous vous répondrons très bientôt.</p>
-      </div>
-    )
+    const message = `Bonjour O'Shopping by Shaw !
+
+Je vous contacte depuis votre site web.
+
+Nom : ${form.nom}
+Email : ${form.email || 'Non renseigné'}
+
+Message :
+${form.message}`
+
+    const whatsappUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`
+
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer')
   }
 
   return (
@@ -44,16 +46,18 @@ export default function ContactForm() {
             className="input-field"
           />
         </div>
+
         <div>
           <label className="input-label">Email</label>
           <input
             type="email"
             value={form.email}
             onChange={e => setForm(f => ({ ...f, email: e.target.value }))}
-            placeholder="votre@email.com"
+            placeholder="votre@email.com (Facultatif)"
             className="input-field"
           />
         </div>
+
         <div>
           <label className="input-label">Message</label>
           <textarea
@@ -65,12 +69,14 @@ export default function ContactForm() {
           />
         </div>
       </div>
+
       <button
         onClick={handleSubmit}
-        disabled={loading || !form.nom || !form.message}
+        disabled={!form.nom.trim() || !form.message.trim()}
         className="btn-primary w-full mt-5 py-4"
       >
-        {loading ? 'Envoi...' : <><Send size={15} /> Envoyer le message</>}
+        <MessageCircle size={16} />
+        Envoyer sur WhatsApp
       </button>
     </div>
   )
