@@ -100,8 +100,8 @@ export default function AboutPage() {
               </div>
 
               {/* Photo fondatrice — composant client avec fallback */}
-              <div style={{ display: 'flex', justifyContent: 'center' }}>
-                <FounderPhoto />
+              {/* <div style={{ display: 'flex', justifyContent: 'center' }}>
+                <FounderPhoto />*/}
               </div>
             </div>
           </div>
