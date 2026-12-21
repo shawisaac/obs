@@ -25,13 +25,15 @@ const InstagramIcon = () => (
   </svg>
 )
 
-const waNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/[^0-9]/g,'') || '225'
+const waNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/[^0-9]/g,'') || '2250759791222'
+const waMessage = "Bonjour O'Shopping by Shaw ! Je vous contacte depuis votre site web et souhaiterais avoir plus d'informations sur vos produits."
+const whatsappUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(waMessage)}`
 
 const SOCIALS = [
   { Icon: FacebookIcon,  label: 'Facebook',  href: 'https://www.facebook.com/Oshoppingbyshaw/?http_ref=eyJ0cyI6MTc5NDA1NzM4MTAwMCwiciI6IiJ9',  bg: '#1877F2'                                                   },
   { Icon: TikTokIcon,    label: 'TikTok',    href: 'https://www.tiktok.com/@shawshopping?_r=1&_t=ZS-9BCtewIxnRh',    bg: '#010101'                                                   },
   { Icon: InstagramIcon, label: 'Instagram', href: 'https://www.instagram.com/oshopping_by_shaw?dlrf=MWJtM24xNWszdnI4eg==', bg: 'linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)' },
-  { Icon: MessageCircle, label: 'WhatsApp',  href: `https://wa.me/${waNumber}`, bg: '#25D366'                                               },
+  { Icon: MessageCircle, label: 'WhatsApp',  href: whatsappUrl, bg: '#25D366'                                               },
 ]
 
 const LIENS = [
@@ -43,7 +45,7 @@ const LIENS = [
 
 export default function Footer() {
   return (
-    <footer style={{ background: '#161616', color: '#666' }}>
+    <footer style={{ background: '#161616', color: '#666' , padding: '5px' }}>
       <div className="container-shop" style={{ padding: '52px 0 32px' }}>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '40px 32px', marginBottom: 48 }}>
 
@@ -83,10 +85,14 @@ export default function Footer() {
           <div>
             <p style={{ fontSize: 10, letterSpacing: 2.5, textTransform: 'uppercase', color: '#aaa', fontWeight: 600, marginBottom: 20 }}>Contact</p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+
+               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: 10, fontSize: 13.5, color: '#666', textDecoration: 'none'}}>
+                  <MessageCircle size={14} color="#25D366" /> WhatsApp disponible
+               </a>
+              
               {[
-                [MessageCircle, 'WhatsApp disponible'       ] as const,
-                [Mail,          'contact@oshoppingbyshaw.ci'] as const,
-                [MapPin,        "Abidjan, Côte d'Ivoire"    ] as const,
+                [Mail,          'oshoppingbyshaw@gmail.com'] as const,
+                [MapPin,        "Camp commando, Koumassi, Abidjan, Côte d'Ivoire"    ] as const,
                 [Phone,         'Service client 7j/7'       ] as const,
               ].map(([Icon, text], i) => (
                 <div key={i} style={{ display: 'flex', alignItems: 'center', gap: 10, fontSize: 13.5, color: '#666' }}>
