@@ -55,14 +55,8 @@ export default function ContactPage() {
               </div>
 
               {/* Map placeholder */}
-              /* <div style={{ marginTop: 28, borderRadius: 20, overflow: 'hidden', height: 200, background: 'linear-gradient(135deg, #FFF4F8, #F9E0EE)', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid #F5E0EA' }}>
-                <div style={{ textAlign: 'center' }}>
-                  <MapPin size={32} color="#C85B80" style={{ margin: '0 auto 10px', display: 'block' }} strokeWidth={1.5} />
-                  <p style={{ fontSize: 13, color: '#C85B80', fontWeight: 500 }}>Abidjan, Côte d'Ivoire</p>
-                  <p style={{ fontSize: 12, color: '#bbb', marginTop: 4 }}>Livraison nationale disponible</p>
-                </div>
-              </div>
-            </div> */
+              
+            </div>
 
             {/* Formulaire */}
             <div>
