@@ -47,9 +47,10 @@ export default async function HomePage() {
             <Link href="/boutique" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: '#C85B80', color: 'white', padding: '14px 32px', borderRadius: 12, fontSize: 15, fontWeight: 600, textDecoration: 'none' }}>
               Voir la boutique <ArrowRight size={16} />
             </Link>
-            <a href={`https://wa.me/${waNumber}`} target="_blank" rel="noopener noreferrer"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: '#25D366', color: 'white', padding: '14px 32px', borderRadius: 12, fontSize: 15, fontWeight: 600, textDecoration: 'none' }}>
-              <MessageCircle size={16} /> WhatsApp
+            <a href={`https://wa.me/${waNumber}?text=${encodeURIComponent(
+              "Bonjour O'Shopping by Shaw ! Je visite votre boutique en ligne et je souhaiterais avoir plus d'informations sur vos produits."
+                )}`} target="_blank" rel="noopener noreferrer" style={{display: 'inline-flex',alignItems: 'center',gap: 8,background: '#25D366',color: 'white',padding: '14px 32px',borderRadius: 12,fontSize: 15,fontWeight: 600,textDecoration: 'none'}}>
+                <MessageCircle size={16} /> WhatsApp
             </a>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.6fr 1fr', gap: 14, maxWidth: 900, margin: '52px auto 0', height: 220 }}>
