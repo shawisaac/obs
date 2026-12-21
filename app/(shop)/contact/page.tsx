@@ -9,9 +9,9 @@ import ContactForm from './ContactForm'
 export const metadata: Metadata = { title: 'Contact' }
 
 const INFOS = [
-  { icon: MessageCircle, titre: 'WhatsApp', valeur: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '+225 01 43 8188 69', sub: 'Disponible 7j/7 — Réponse rapide' },
+  { icon: MessageCircle, titre: 'WhatsApp', valeur: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '+225 07 59 79 12 22', sub: 'Disponible 7j /7 — Réponse rapide' },
   { icon: Mail,          titre: 'Email',    valeur: 'oshoppingbyshaw@gmail.com',                                  sub: 'Réponse sous 24h' },
-  { icon: MapPin,        titre: 'Adresse',  valeur: "Abidjan, Côte d'Ivoire",                                      sub: 'Livraison nationale disponible' },
+  { icon: MapPin,        titre: 'Adresse',  valeur: "Camp commando, Koumassi, Abidjan, Côte d'Ivoire",            sub: 'Livraison nationale disponible' },
   { icon: Clock,         titre: 'Horaires', valeur: 'Lun–Sam, 8h–20h',                                            sub: 'Dimanche sur WhatsApp' },
 ]
 
@@ -55,14 +55,14 @@ export default function ContactPage() {
               </div>
 
               {/* Map placeholder */}
-              <div style={{ marginTop: 28, borderRadius: 20, overflow: 'hidden', height: 200, background: 'linear-gradient(135deg, #FFF4F8, #F9E0EE)', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid #F5E0EA' }}>
+              /* <div style={{ marginTop: 28, borderRadius: 20, overflow: 'hidden', height: 200, background: 'linear-gradient(135deg, #FFF4F8, #F9E0EE)', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid #F5E0EA' }}>
                 <div style={{ textAlign: 'center' }}>
                   <MapPin size={32} color="#C85B80" style={{ margin: '0 auto 10px', display: 'block' }} strokeWidth={1.5} />
                   <p style={{ fontSize: 13, color: '#C85B80', fontWeight: 500 }}>Abidjan, Côte d'Ivoire</p>
                   <p style={{ fontSize: 12, color: '#bbb', marginTop: 4 }}>Livraison nationale disponible</p>
                 </div>
               </div>
-            </div>
+            </div> */
 
             {/* Formulaire */}
             <div>
