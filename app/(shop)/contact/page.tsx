@@ -53,9 +53,6 @@ export default function ContactPage() {
                   </div>
                 ))}
               </div>
-
-              {/* Map placeholder */}
-              
             </div>
 
             {/* Formulaire */}
