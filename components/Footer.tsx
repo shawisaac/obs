@@ -45,7 +45,7 @@ const LIENS = [
 
 export default function Footer() {
   return (
-    <footer style={{ background: '#161616', color: '#666' , padding: '5px' }}>
+    <footer style={{ background: '#161616', color: '#666' , padding: '10px' }}>
       <div className="container-shop" style={{ padding: '52px 0 32px' }}>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '40px 32px', marginBottom: 48 }}>
 
